@@ -31,7 +31,6 @@ export const Comments = ({post}) =>{
             if (response.isSuccess) {
                 setComments(response.data);   
             }
-            console.log(comments)
         }
         getData();
     }, [post,toggle]);

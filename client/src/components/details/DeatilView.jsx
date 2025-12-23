@@ -29,7 +29,7 @@ const DetailView = () => {
             }
         }
         fetchData();
-    },[])
+    })
 
     const deleteBlog = async () => {
         try {
@@ -70,7 +70,7 @@ const DetailView = () => {
             </Author>
 
             <Description>{post.description}</Description>
-            {Object.keys(post).length != 0 && <Comments post={post}/>}
+            {Object.keys(post).length !== 0 && <Comments post={post}/>}
         </Container>
     )
 }
